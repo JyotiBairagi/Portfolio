@@ -4,7 +4,7 @@ This is my personal portfolio website built using a responsive Bootstrap templat
 
 🚀 Live Demo
 
-🔗 https://yourusername.github.io
+🔗 https://github.com/JyotiBairagi/Portfolio
 
 👩‍💻 About Me
 
