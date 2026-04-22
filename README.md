@@ -67,10 +67,15 @@ NCC B & C Certificate Holder
 Participated in National Trekking Camp (Dharamshala)
 IEEE Conference Participation (ICCCIT-2025)
 📫 Contact Me
+
 📧 Email: jyotibairagi2164@gmail.com
+
 📍 Location: Indore, Madhya Pradesh
+
 🔗 LinkedIn: https://www.linkedin.com/in/jyoti-bairagi
+
 💻 GitHub: https://github.com/jyotibairagi
+
 📌 How to Run Locally
 
 Open index.html in your browser
